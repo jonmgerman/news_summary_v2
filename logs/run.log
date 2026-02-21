@@ -1,0 +1,18 @@
+2026-02-19 20:45:57,933 - INFO - Loading configuration...
+2026-02-19 20:45:59,770 - INFO - Collected 10 recent articles
+2026-02-19 20:45:59,771 - INFO - 0 unique articles found
+2026-02-19 20:45:59,771 - INFO - Generated summary of 28 characters
+2026-02-19 20:45:59,771 - INFO - Written summary to daily_news_digest.md
+2026-02-19 20:45:59,772 - INFO - Saved seen articles to state file
+2026-02-19 20:53:05,176 - INFO - Loading configuration...
+2026-02-19 20:53:07,419 - INFO - Collected 10 recent articles
+2026-02-19 20:53:07,419 - INFO - 2 unique articles found
+2026-02-19 20:53:43,221 - INFO - Generated summary of 702 characters
+2026-02-19 20:53:43,222 - INFO - Written summary named 'Daily News Digest' to daily_digest\2026-02-19.md
+2026-02-19 20:53:43,223 - INFO - Saved seen articles to state file
+2026-02-20 16:49:26,161 - INFO - Loading configuration...
+2026-02-20 16:49:33,814 - INFO - Collected 10 recent articles
+2026-02-20 16:49:33,814 - INFO - 10 unique articles found
+2026-02-20 16:50:20,084 - INFO - Generated summary of 2374 characters
+2026-02-20 16:50:20,085 - INFO - Written summary named 'Daily News Digest' to daily_digest\2026-02-20.md
+2026-02-20 16:50:20,085 - INFO - Saved seen articles to state file

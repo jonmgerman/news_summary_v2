@@ -1,0 +1,62 @@
+[
+  {
+    "handle": "@heraldleader",
+    "name": "Lexington Herald-Leader",
+    "category": "news",
+    "description": "Primary daily newspaper covering Lexington and Central Kentucky"
+  },
+  {
+    "handle": "@FOX56News",
+    "name": "FOX 56 News",
+    "category": "tv_news",
+    "description": "Local TV news, weather, and breaking news for Central Kentucky"
+  },
+  {
+    "handle": "@SpectrumNews1KY",
+    "name": "Spectrum News 1 Kentucky",
+    "category": "tv_news",
+    "description": "Kentucky-focused news with Lexington coverage"
+  },
+  {
+    "handle": "@LexingtonKyGov",
+    "name": "Lexington-Fayette Urban County Government",
+    "category": "government",
+    "description": "Official city government announcements and public information"
+  },
+  {
+    "handle": "@LexingtonForum",
+    "name": "The Lexington Forum",
+    "category": "community",
+    "description": "Civic discussions, events, and community issues"
+  },
+  {
+    "handle": "@WRFL",
+    "name": "WRFL 88.1 FM",
+    "category": "radio",
+    "description": "University of Kentucky student radio covering local culture and events"
+  },
+  {
+    "handle": "@LexGoEat",
+    "name": "LexGo Eat",
+    "category": "food",
+    "description": "Local food, dining, and social scene coverage"
+  },
+  {
+    "handle": "@KentuckySports",
+    "name": "Kentucky Sports",
+    "category": "sports",
+    "description": "University of Kentucky and local sports news"
+  },
+  {
+    "handle": "@DowntownLex",
+    "name": "Downtown Lexington Partnership",
+    "category": "events",
+    "description": "Downtown Lexington news, events, and development updates"
+  },
+  {
+    "handle": "@CommerceLex",
+    "name": "Commerce Lexington",
+    "category": "business",
+    "description": "Business, economic development, and chamber updates for Lexington"
+  }
+]

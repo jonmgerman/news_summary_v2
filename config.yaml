@@ -1,0 +1,17 @@
+feeds:
+  - name: LEX18 News
+    url: https://www.lex18.com/news/rss
+
+  - name: Lexington Times
+    url: https://lexingtonky.news/feed
+
+  - name: WKYT
+    url: https://www.wkyt.com/rss
+
+ollama:
+  url: http://localhost:11434/api/generate
+  model: llama3.1:8b
+
+settings:
+  lookback_hours: 24
+  output_file: daily_news_digest.md

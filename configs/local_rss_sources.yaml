@@ -1,0 +1,55 @@
+lexington_ky:
+  local_tv:
+    - name: LEX18 News
+      website: https://www.lex18.com
+      rss: https://www.lex18.com/news/rss
+      coverage: local
+
+    - name: WKYT
+      website: https://www.wkyt.com
+      rss: https://www.wkyt.com/rss
+      coverage: local
+
+    - name: WTVQ (ABC 36)
+      website: https://www.wtvq.com
+      rss: https://www.wtvq.com/feed
+      coverage: local
+
+    - name: FOX 56 News (WDKY)
+      website: https://fox56news.com
+      rss: https://fox56news.com/rss
+      coverage: local
+
+  local_print_and_digital:
+    - name: Lexington Herald-Leader
+      website: https://www.kentucky.com
+      rss: https://www.kentucky.com/latest-news/rss
+      coverage: local
+
+    - name: The Lexington Times
+      website: https://lexingtonky.news
+      rss: https://lexingtonky.news/feed
+      coverage: local
+
+kentucky_statewide:
+  statewide_tv:
+    - name: Spectrum News 1 Kentucky
+      website: https://spectrumnews1.com/ky
+      rss: https://spectrumnews1.com/ky/rss
+      coverage: statewide
+
+    - name: WDRB News
+      website: https://www.wdrb.com
+      rss: https://www.wdrb.com/rss
+      coverage: statewide
+
+  statewide_print_and_digital:
+    - name: Courier Journal
+      website: https://www.courier-journal.com
+      rss: https://www.courier-journal.com/rss
+      coverage: statewide
+
+    - name: Kentucky Today
+      website: https://www.kentuckytoday.com
+      rss: https://www.kentuckytoday.com/feed
+      coverag
